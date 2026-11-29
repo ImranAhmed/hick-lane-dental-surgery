@@ -10,7 +10,7 @@ export function PrivacyPage() {
     <section className="pb-24 pt-32 sm:pt-40">
       <div className="mx-auto max-w-3xl px-5 sm:px-8">
         <p className="eyebrow">Legal</p>
-        <h1 className="mt-5 text-balance text-4xl font-medium tracking-[-0.02em] sm:text-6xl">
+        <h1 className="mt-5 text-balance text-4xl tracking-[-0.02em] sm:text-6xl">
           Privacy notice
         </h1>
         <p className="mt-6 text-lg leading-relaxed text-ink-soft">

@@ -4,8 +4,8 @@
   "description": "A friendly dental practice at 17 Hick Lane, Batley. Check-ups, hygiene, fillings, whitening and emergency care.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FBF8F3",
-  "theme_color": "#0A2A33",
+  "background_color": "#FDF5D3",
+  "theme_color": "#FDF5D3",
   "lang": "en-GB",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },

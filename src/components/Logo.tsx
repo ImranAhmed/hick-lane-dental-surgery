@@ -4,20 +4,20 @@ export const TOOTH_PATH =
 export function ToothMark({ className = "h-10 w-10" }: { className?: string }) {
   return (
     <svg viewBox="0 0 64 64" className={className} aria-hidden="true" focusable="false">
-      <rect width="64" height="64" rx="18" fill="#0E8A8C" />
-      <path transform="translate(10 10) scale(1.5)" fill="#fff" d={TOOTH_PATH} />
+      <rect width="64" height="64" rx="20" fill="#EE6A00" />
+      <path transform="translate(10 10) scale(1.5)" fill="#1B1503" d={TOOTH_PATH} />
     </svg>
   );
 }
 
 export function Logo({ tone = "dark" }: { tone?: "dark" | "light" }) {
   const main = tone === "dark" ? "text-ink" : "text-white";
-  const sub = tone === "dark" ? "text-teal-deep" : "text-teal-soft";
+  const sub = tone === "dark" ? "text-ink" : "text-sun";
   return (
     <span className="flex items-center gap-3">
       <ToothMark className="h-10 w-10 shrink-0 sm:h-11 sm:w-11" />
       <span className="flex flex-col leading-none">
-        <span className={`font-display text-[19px] font-semibold tracking-tight sm:text-[21px] ${main}`}>
+        <span className={`font-display text-[20px] font-extrabold tracking-tight sm:text-[22px] ${main}`}>
           Hick Lane
         </span>
         {/* Keeps the accessible name "Hick Lane Dental Surgery" with a proper space. */}

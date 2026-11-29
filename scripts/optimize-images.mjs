@@ -63,11 +63,9 @@ const photos = [
 const MANIFEST_FILE = "src/data/imageManifest.ts";
 const present = photos.filter((p) => fs.existsSync(path.join(SRC, p.file)));
 if (!present.length) {
-  console.error(
-    `No source photos found in ./${SRC}. Add the originals (e.g. from Unsplash) and run again. ` +
-      `public/img was left untouched.`,
+  console.log(
+    `- no source photos in ./${SRC}; public/img left untouched (icons and social card still rebuilt)`,
   );
-  process.exit(1);
 }
 for (const p of photos) {
   if (!present.includes(p)) console.log(`- skipped ${p.key} (original not in ./${SRC}, existing files kept)`);
@@ -143,40 +141,48 @@ console.log("✔ icons");
 const W = 1200;
 const H = 630;
 
-// The card is built from the whitening photo; keep the existing one if that
-// original is not around (this is the last step, so exiting here is safe).
-if (!fs.existsSync(path.join(SRC, photos[2].file))) {
-  console.log("- skipped og-image.jpg (whitening original not present, existing card kept)");
-  process.exit(0);
-}
-const bg = await sharp(path.join(SRC, photos[2].file))
-  .rotate()
-  .resize(W, H, { fit: "cover", position: "right" })
+// Flat card built from the already-optimised brush photo, so it never needs the
+// original files and can always be regenerated.
+const PHOTO = { x: 704, y: 64, w: 432, h: 502, r: 56 };
+const photo = await sharp(path.join(OUT, "brush-960.jpg"))
+  .resize(PHOTO.w, PHOTO.h, { fit: "cover", position: "attention" })
+  .composite([
+    {
+      input: Buffer.from(
+        `<svg width="${PHOTO.w}" height="${PHOTO.h}"><rect width="${PHOTO.w}" height="${PHOTO.h}" rx="${PHOTO.r}" fill="#fff"/></svg>`,
+      ),
+      blend: "dest-in",
+    },
+  ])
+  .png()
   .toBuffer();
 
+const FONT = "Segoe UI, Helvetica, Arial, sans-serif";
 const overlay = Buffer.from(`
 <svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#062229" stop-opacity="0.98"/>
-      <stop offset="0.55" stop-color="#062229" stop-opacity="0.86"/>
-      <stop offset="1" stop-color="#062229" stop-opacity="0.15"/>
-    </linearGradient>
-  </defs>
-  <rect width="${W}" height="${H}" fill="url(#g)"/>
-  <g transform="translate(72 74)">
-    <rect width="68" height="68" rx="20" fill="#14A3A3"/>
-    <path transform="translate(10 10) scale(1.5)" fill="#fff" d="M16 6.5C14 4.5 9.5 4 7.5 7 5.8 9.6 6.6 13 7.7 16c.9 2.500.9 5 1.700 8 .5 2 1.900 2.500 2.800 1 1.200-2 1.600-5 3.800-5s2.600 3 3.800 5c.9 1.500 2.300 1 2.800-1 .8-3 .8-5.500 1.700-8 1.100-3 1.900-6.400.2-9C22.500 4 18 4.500 16 6.500Z"/>
-    <text x="90" y="30" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" letter-spacing="1">HICK LANE</text>
-    <text x="90" y="58" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="500" fill="#9fdcd9" letter-spacing="4">DENTAL SURGERY</text>
+  <g transform="translate(72 72)">
+    <rect width="68" height="68" rx="21" fill="#EE6A00"/>
+    <path transform="translate(10 10) scale(1.5)" fill="#1B1503" d="M16 6.5C14 4.5 9.5 4 7.5 7 5.8 9.6 6.6 13 7.7 16c.9 2.5.9 5 1.7 8 .5 2 1.9 2.5 2.8 1 1.2-2 1.6-5 3.8-5s2.6 3 3.8 5c.9 1.5 2.3 1 2.8-1 .8-3 .8-5.5 1.7-8 1.1-3 1.9-6.4.2-9C22.5 4 18 4.5 16 6.5Z"/>
+    <text x="88" y="30" font-family="${FONT}" font-size="26" font-weight="800" fill="#1B1503">Hick Lane</text>
+    <text x="88" y="58" font-family="${FONT}" font-size="15" font-weight="700" fill="#1B1503" letter-spacing="5">DENTAL SURGERY</text>
   </g>
-  <text x="72" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="600" fill="#ffffff">Modern, gentle</text>
-  <text x="72" y="418" font-family="Georgia, 'Times New Roman', serif" font-size="78" font-weight="600" font-style="italic" fill="#ff8f6b">dentistry in Batley</text>
-  <text x="72" y="500" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#d6ecea">17 Hick Lane, Batley WF17 5TD  ·  01924 474929</text>
+  <rect x="64" y="258" width="380" height="96" rx="22" fill="#8CCBA5"/>
+  <text x="72" y="236" font-family="${FONT}" font-size="80" font-weight="800" fill="#1B1503" letter-spacing="-3">Gentle, modern</text>
+  <text x="76" y="334" font-family="${FONT}" font-size="80" font-weight="800" fill="#1B1503" letter-spacing="-3">dentistry</text>
+  <text x="72" y="432" font-family="${FONT}" font-size="80" font-weight="800" fill="#1B1503" letter-spacing="-3">in Batley.</text>
+  <text x="72" y="520" font-family="${FONT}" font-size="26" font-weight="600" fill="#1B1503">17 Hick Lane, Batley WF17 5TD  ·  01924 474929</text>
+  <g transform="translate(${PHOTO.x} 150) rotate(-10)">
+    <circle r="76" fill="#EE6A00"/>
+    <text y="-4" text-anchor="middle" font-family="${FONT}" font-size="30" font-weight="800" fill="#1B1503">NHS</text>
+    <text y="30" text-anchor="middle" font-family="${FONT}" font-size="24" font-weight="800" fill="#1B1503">+ private</text>
+  </g>
 </svg>`);
 
-await sharp(bg)
-  .composite([{ input: overlay }])
-  .jpeg({ quality: 84, mozjpeg: true })
+await sharp({ create: { width: W, height: H, channels: 3, background: "#D9AE00" } })
+  .composite([
+    { input: photo, left: PHOTO.x, top: PHOTO.y },
+    { input: overlay },
+  ])
+  .jpeg({ quality: 86, mozjpeg: true })
   .toFile("public/og-image.jpg");
 console.log("✔ og-image.jpg");

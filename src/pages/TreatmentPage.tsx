@@ -31,7 +31,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
   return (
     <>
       {/* Header */}
-      <section className="relative overflow-hidden pb-14 pt-28 sm:pt-32 lg:pb-20 lg:pt-36">
+      <section className="relative overflow-hidden bg-sun-pale pb-14 pt-28 sm:pt-32 lg:pb-20 lg:pt-36">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <nav aria-label="Breadcrumb" className="animate-rise text-sm text-ink-mute">
             <ol className="flex flex-wrap items-center gap-2">
@@ -50,12 +50,12 @@ export function TreatmentPage({ slug }: { slug: string }) {
           <div className="mt-10 grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <span
-                className="inline-flex h-14 w-14 animate-rise items-center justify-center rounded-2xl bg-teal text-white shadow-soft"
+                className="inline-flex h-14 w-14 animate-rise items-center justify-center rounded-2xl bg-tangerine text-ink"
               >
                 <Icon name={t.icon} className="h-7 w-7" />
               </span>
               <h1
-                className="mt-6 animate-rise text-balance text-[clamp(2.4rem,5.4vw,4.4rem)] font-medium leading-[1.04] tracking-[-0.025em]"
+                className="mt-6 animate-rise text-balance text-[clamp(2.4rem,5.4vw,4.4rem)] leading-[1] tracking-[-0.04em]"
                 style={{ animationDelay: "80ms" }}
               >
                 {t.h1}
@@ -70,12 +70,12 @@ export function TreatmentPage({ slug }: { slug: string }) {
                 className="mt-9 flex animate-rise flex-col gap-3 sm:flex-row"
                 style={{ animationDelay: "240ms" }}
               >
-                <a href="/#book" className="btn-coral !px-7 !py-4 text-base">
+                <a href="/#book" className="btn-ink !px-7 !py-4 text-base">
                   Book an appointment
                   <Icon name="arrow" className="h-4 w-4" />
                 </a>
                 <a href={PHONE_HREF} className="btn-ghost !px-7 !py-4 text-base">
-                  <Icon name="phone" className="h-4 w-4 text-teal" />
+                  <Icon name="phone" className="h-4 w-4 text-ink" />
                   {PHONE_DISPLAY}
                 </a>
               </div>
@@ -83,7 +83,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
 
             <div className="animate-rise lg:col-span-6" style={{ animationDelay: "160ms" }}>
               <div className="relative">
-                <div className="aspect-[4/3] overflow-hidden rounded-[2rem] bg-teal-soft shadow-lift ring-1 ring-ink/5">
+                <div className="aspect-[4/3] overflow-hidden rounded-[2rem] bg-sun-soft">
                   <Picture
                     name={t.image}
                     alt={`${IMAGE_ALT[t.image]}, illustrating ${t.name.toLowerCase()}`}
@@ -93,7 +93,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
                     style={{ objectPosition: t.imagePosition }}
                   />
                 </div>
-                <div className="absolute -bottom-4 left-5 rounded-2xl border border-white/70 bg-white/85 px-4 py-3 shadow-lift backdrop-blur-xl sm:left-8">
+                <div className="absolute -bottom-4 left-5 rounded-2xl bg-white px-4 py-3 shadow-lift sm:left-8">
                   <OpenStatusPill />
                 </div>
               </div>
@@ -103,7 +103,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
       </section>
 
       {/* Body */}
-      <section className="pb-20 sm:pb-28">
+      <section className="bg-white py-20 sm:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12">
           <article className="prose-dental lg:col-span-7">
             {t.sections.map((s, i) => (
@@ -126,12 +126,12 @@ export function TreatmentPage({ slug }: { slug: string }) {
                 {t.steps.map((s, i) => (
                   <li
                     key={s.title}
-                    className="rounded-3xl border border-ink/10 bg-white p-6 shadow-soft !pl-6 before:hidden"
+                    className="rounded-3xl bg-sun-pale p-6 !pl-6 before:hidden"
                   >
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-ink font-display text-base text-white">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-ink font-display text-base font-bold text-sun">
                       {i + 1}
                     </span>
-                    <h3 className="!mt-4 font-display !text-xl font-medium">{s.title}</h3>
+                    <h3 className="!mt-4 font-display !text-xl">{s.title}</h3>
                     <p className="!mt-2 !text-[15px] !leading-relaxed">{s.body}</p>
                   </li>
                 ))}
@@ -142,8 +142,8 @@ export function TreatmentPage({ slug }: { slug: string }) {
           <aside className="lg:col-span-5">
             <div className="space-y-5 lg:sticky lg:top-28">
               <Reveal>
-                <div className="rounded-[2rem] bg-ink p-7 text-white shadow-lift sm:p-8">
-                  <h2 className="font-display text-2xl font-medium tracking-tight">
+                <div className="rounded-[2rem] bg-ink p-7 text-white sm:p-8">
+                  <h2 className="font-display text-2xl tracking-tight">
                     {isEmergency ? "In pain right now?" : "Book this treatment"}
                   </h2>
                   <p className="mt-3 text-[15px] leading-relaxed text-white/70">
@@ -152,7 +152,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
                       : "Call us or send a request. We will explain your options and the cost before anything begins."}
                   </p>
                   <div className="mt-6 flex flex-col gap-3">
-                    <a href={PHONE_HREF} className="btn-coral">
+                    <a href={PHONE_HREF} className="btn-orange">
                       <Icon name="phone" className="h-4 w-4" />
                       Call {PHONE_DISPLAY}
                     </a>
@@ -179,8 +179,8 @@ export function TreatmentPage({ slug }: { slug: string }) {
               </Reveal>
 
               <Reveal delay={80}>
-                <div className="rounded-[2rem] border border-ink/10 bg-white p-7 shadow-soft sm:p-8">
-                  <h2 className="font-display text-2xl font-medium tracking-tight">Opening hours</h2>
+                <div className="rounded-[2rem] bg-sun-pale p-7 sm:p-8">
+                  <h2 className="font-display text-2xl tracking-tight">Opening hours</h2>
                   <div className="mt-3">
                     <HoursTable />
                   </div>
@@ -192,12 +192,12 @@ export function TreatmentPage({ slug }: { slug: string }) {
       </section>
 
       {/* FAQs */}
-      <section className="bg-cream-warm py-20 sm:py-24">
+      <section className="bg-sun-pale py-20 sm:py-24">
         <div className="mx-auto max-w-4xl px-5 sm:px-8">
           <Reveal>
             <p className="eyebrow">FAQs</p>
-            <h2 className="mt-5 text-balance text-4xl font-medium leading-[1.05] tracking-[-0.02em] sm:text-5xl">
-              {t.name}: <em className="font-normal italic text-teal">common questions</em>
+            <h2 className="mt-5 text-balance text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl">
+              {t.name}: <em className="hl">common questions</em>
             </h2>
           </Reveal>
           <Reveal delay={80} className="mt-10">
@@ -210,21 +210,21 @@ export function TreatmentPage({ slug }: { slug: string }) {
       <section className="py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
-            <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">Related treatments</h2>
+            <h2 className="text-3xl tracking-tight sm:text-4xl">Related treatments</h2>
           </Reveal>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {related.map((r, i) => (
               <Reveal key={r.slug} delay={i * 80}>
                 <a
                   href={treatmentPath(r.slug)}
-                  className="group flex h-full flex-col rounded-[1.75rem] border border-ink/10 bg-white p-6 shadow-soft transition duration-300 hover:-translate-y-1 hover:border-teal/40 hover:shadow-lift"
+                  className="group flex h-full flex-col rounded-[1.75rem] bg-sun-pale p-6 transition duration-300 hover:-translate-y-1"
                 >
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-teal-mist text-teal-deep transition group-hover:bg-teal group-hover:text-white">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-ink transition group-hover:bg-tangerine">
                     <Icon name={r.icon} className="h-6 w-6" />
                   </span>
-                  <h3 className="mt-6 font-display text-2xl font-medium tracking-tight">{r.name}</h3>
+                  <h3 className="mt-6 font-display text-2xl tracking-tight">{r.name}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-ink-soft">{r.blurb}</p>
-                  <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-teal-deep">
+                  <span className="mt-auto inline-flex items-center gap-2 pt-6 text-sm font-semibold text-ink">
                     Learn more
                     <Icon name="arrow" className="h-4 w-4 transition group-hover:translate-x-1" />
                   </span>
@@ -238,21 +238,21 @@ export function TreatmentPage({ slug }: { slug: string }) {
       {/* CTA band */}
       <section className="px-5 pb-24 sm:px-8 lg:pb-28">
         <Reveal>
-          <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.25rem] bg-ink p-8 text-white sm:p-14">
+          <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.25rem] bg-tangerine p-8 text-ink sm:p-14">
             <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
               <div className="max-w-xl">
-                <h2 className="text-balance text-3xl font-medium leading-tight tracking-tight sm:text-5xl">
-                  Take the first step <em className="font-normal italic text-coral">today.</em>
+                <h2 className="text-balance text-3xl leading-tight tracking-tight sm:text-5xl">
+                  Take the first step <em className="hl hl-white">today.</em>
                 </h2>
-                <p className="mt-4 text-lg text-white/70">
+                <p className="mt-4 text-lg text-ink">
                   A friendly team, clear advice and honest costs, right here on Hick Lane.
                 </p>
               </div>
               <div className="flex flex-col gap-3 sm:flex-row">
-                <a href="/#book" className="btn-coral !px-7 !py-4 text-base">
+                <a href="/#book" className="btn-ink !px-7 !py-4 text-base">
                   Book an appointment
                 </a>
-                <a href={PHONE_HREF} className="btn-ghost-light !px-7 !py-4 text-base">
+                <a href={PHONE_HREF} className="btn-ghost !px-7 !py-4 text-base">
                   <Icon name="phone" className="h-4 w-4" />
                   {PHONE_DISPLAY}
                 </a>

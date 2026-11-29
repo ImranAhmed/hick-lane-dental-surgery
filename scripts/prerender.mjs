@@ -35,8 +35,7 @@ if (cssLink) {
   const assets = fs.readdirSync(path.join(DIST, "assets"));
   const aboveTheFold = [
     /^plus-jakarta-sans-latin-wght-normal-.*\.woff2$/,
-    /^fraunces-latin-wght-normal-.*\.woff2$/,
-    /^fraunces-latin-wght-italic-.*\.woff2$/,
+    /^bricolage-grotesque-latin-wght-normal-.*\.woff2$/,
   ];
   const preloads = aboveTheFold
     .map((re) => assets.find((f) => re.test(f)))

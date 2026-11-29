@@ -3,15 +3,15 @@ import { PHONE_DISPLAY, PHONE_HREF } from "../siteConfig";
 
 export function NotFoundPage() {
   return (
-    <section className="relative flex min-h-[80vh] items-center overflow-hidden pb-24 pt-32">
+    <section className="relative flex min-h-[80vh] bg-sun-pale items-center overflow-hidden pb-24 pt-32">
       <div className="relative mx-auto max-w-2xl px-5 text-center sm:px-8">
-        <p className="font-display text-[8rem] font-medium italic leading-none text-teal/30 sm:text-[11rem]">
+        <p className="font-display text-[8rem] font-extrabold leading-none tracking-tighter text-ink sm:text-[12rem]">
           404
         </p>
-        <h1 className="-mt-6 text-balance text-4xl font-medium tracking-tight sm:text-5xl">
+        <h1 className="-mt-4 text-balance text-4xl sm:text-5xl">
           That page has gone for a check-up.
         </h1>
-        <p className="mt-5 text-lg text-ink-soft">
+        <p className="mt-5 text-lg text-ink">
           We could not find what you were looking for. Head back home or give us a call.
         </p>
         <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
@@ -20,7 +20,7 @@ export function NotFoundPage() {
             <Icon name="arrow" className="h-4 w-4" />
           </a>
           <a href={PHONE_HREF} className="btn-ghost">
-            <Icon name="phone" className="h-4 w-4 text-teal" />
+            <Icon name="phone" className="h-4 w-4 text-ink" />
             {PHONE_DISPLAY}
           </a>
         </div>

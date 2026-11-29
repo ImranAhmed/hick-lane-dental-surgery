@@ -12,7 +12,7 @@ const encode = (data: Record<string, string>) =>
     .join("&");
 
 const field =
-  "mt-2 w-full rounded-2xl border border-ink/15 bg-white px-4 py-3.5 text-[16px] text-ink outline-none transition placeholder:text-ink-mute/70 focus:border-teal focus:ring-4 focus:ring-teal/15";
+  "mt-2 w-full rounded-2xl border-2 border-ink/20 bg-white px-4 py-3.5 text-[16px] text-ink outline-none transition placeholder:text-ink-mute/70 focus:border-ink focus:ring-4 focus:ring-sun";
 const label = "block text-sm font-semibold text-ink";
 
 const TREATMENT_OPTIONS = [
@@ -53,16 +53,16 @@ function ContactForm() {
     return (
       <div
         role="status"
-        className="flex min-h-[26rem] flex-col items-center justify-center rounded-[2rem] bg-white p-10 text-center shadow-lift"
+        className="flex min-h-[26rem] flex-col items-center justify-center rounded-[2rem] bg-white p-10 text-center"
       >
-        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-teal text-white">
+        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-tangerine text-ink">
           <Icon name="check" className="h-8 w-8" strokeWidth={2.5} />
         </span>
-        <h3 className="mt-6 font-display text-3xl font-medium tracking-tight">Request received</h3>
+        <h3 className="mt-6 font-display text-3xl tracking-tight">Request received</h3>
         <p className="mt-3 max-w-sm text-[16px] leading-relaxed text-ink-soft">
           Thank you. We will be in touch during opening hours to arrange your appointment. If
           it is urgent, please call us on{" "}
-          <a href={PHONE_HREF} className="font-semibold text-teal-deep underline underline-offset-4">
+          <a href={PHONE_HREF} className="font-semibold text-ink underline underline-offset-4">
             {PHONE_DISPLAY}
           </a>
           .
@@ -81,7 +81,7 @@ function ContactForm() {
       data-netlify="true"
       data-netlify-honeypot="bot-field"
       onSubmit={onSubmit}
-      className="rounded-[2rem] bg-white p-6 shadow-lift sm:p-9"
+      className="rounded-[2rem] bg-white p-6 sm:p-9"
     >
       <input type="hidden" name="form-name" value={NETLIFY_FORM_NAME} />
       <p className="hidden">
@@ -152,12 +152,12 @@ function ContactForm() {
               name="consent"
               value="yes"
               required
-              className="mt-1 h-5 w-5 shrink-0 rounded border-ink/30 text-teal accent-teal"
+              className="mt-1 h-5 w-5 shrink-0 rounded border-ink/30 text-ink accent-ink"
             />
             <span>
               I am happy for Hick Lane Dental Surgery to use these details to contact me
               about my request, as described in the{" "}
-              <a href="/privacy/" className="font-semibold text-teal-deep underline underline-offset-4">
+              <a href="/privacy/" className="font-semibold text-ink underline underline-offset-4">
                 privacy notice
               </a>
               .
@@ -169,7 +169,7 @@ function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="btn-coral mt-7 w-full !py-4 text-base disabled:pointer-events-none disabled:opacity-60"
+        className="btn-orange mt-7 w-full !py-4 text-base disabled:pointer-events-none disabled:opacity-60"
       >
         {status === "submitting" ? "Sending…" : "Request my appointment"}
         {status !== "submitting" && <Icon name="arrow" className="h-4 w-4" />}
@@ -178,7 +178,7 @@ function ContactForm() {
       {status === "error" && (
         <p
           role="alert"
-          className="mt-4 rounded-2xl bg-coral-soft px-4 py-3 text-sm leading-relaxed text-ink"
+          className="mt-4 rounded-2xl bg-tangerine-soft px-4 py-3 text-sm leading-relaxed text-ink"
         >
           Sorry, that did not send. Please try again or call us on{" "}
           <a href={PHONE_HREF} className="font-semibold underline underline-offset-4">
@@ -193,43 +193,43 @@ function ContactForm() {
 
 export function BookSection() {
   return (
-    <section id="book" className="relative overflow-hidden bg-ink py-20 text-white sm:py-28">
+    <section id="book" className="relative overflow-hidden bg-tangerine py-20 text-ink sm:py-28">
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-5">
-          <p className="eyebrow !text-teal-soft">Book an appointment</p>
-          <h2 className="mt-5 text-balance text-4xl font-medium leading-[1.05] tracking-[-0.02em] sm:text-5xl lg:text-6xl">
-            Ready when <em className="font-normal italic text-coral">you are.</em>
+          <p className="eyebrow before:bg-ink">Book an appointment</p>
+          <h2 className="mt-5 text-balance text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl lg:text-6xl">
+            Ready when <em className="hl hl-white">you are.</em>
           </h2>
-          <p className="mt-6 max-w-md text-lg leading-relaxed text-white/70">
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-ink">
             Send us a request and we will call you back during opening hours to find a time
             that suits you. Prefer to talk now? Ring us.
           </p>
 
           <a
             href={PHONE_HREF}
-            className="group mt-9 flex max-w-sm items-center gap-4 rounded-3xl border border-white/15 bg-white/5 p-5 backdrop-blur transition hover:border-white/40 hover:bg-white/10"
+            className="group mt-9 flex max-w-sm items-center gap-4 rounded-3xl bg-ink p-5 text-white transition hover:bg-ink-deep"
           >
-            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-coral text-ink-deep">
+            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-tangerine text-ink">
               <Icon name="phone" className="h-6 w-6" />
             </span>
             <span>
-              <span className="block text-xs font-bold uppercase tracking-[0.18em] text-teal-soft">
+              <span className="block text-xs font-bold uppercase tracking-[0.18em] text-sun">
                 Call the practice
               </span>
-              <span className="mt-1 block font-display text-3xl font-medium tracking-tight">
+              <span className="mt-1 block font-display text-3xl tracking-tight">
                 {PHONE_DISPLAY}
               </span>
             </span>
           </a>
 
-          <ul className="mt-9 space-y-3.5 text-[15px] text-white/75">
+          <ul className="mt-9 space-y-3.5 text-[15px] font-medium text-ink">
             {[
               "No obligation. We will explain your options first",
               "Nervous patients welcome. Just let us know",
               "Dental emergency? Phone rather than use the form",
             ].map((t) => (
               <li key={t} className="flex items-start gap-3">
-                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-teal/30 text-teal-soft">
+                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-ink text-sun">
                   <Icon name="check" className="h-3 w-3" strokeWidth={3} />
                 </span>
                 {t}

@@ -25,7 +25,7 @@ export function Prevention() {
   return (
     <section
       id="prevention"
-      className="relative overflow-hidden bg-cream-warm py-20 sm:py-28"
+      className="relative overflow-hidden bg-mint py-20 sm:py-28"
       aria-labelledby="prevention-heading"
     >
       <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
@@ -35,10 +35,10 @@ export function Prevention() {
             <p className="eyebrow">Prevention</p>
             <h2
               id="prevention-heading"
-              className="mt-5 text-balance text-4xl font-medium leading-[1.05] tracking-[-0.02em] sm:text-5xl"
+              className="mt-5 text-balance text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl"
             >
               The best treatment is the one you{" "}
-              <em className="font-normal italic text-teal">never need.</em>
+              <em className="hl hl-white">never need.</em>
             </h2>
             <p className="mt-6 max-w-lg text-lg leading-relaxed text-ink-soft">
               Most dental problems build up slowly and quietly. A few good habits at
@@ -50,11 +50,11 @@ export function Prevention() {
           <ul className="mt-9 space-y-5">
             {habits.map((h, i) => (
               <Reveal as="li" key={h.title} delay={i * 80} className="flex gap-4">
-                <span className="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-teal-mist text-teal-deep">
+                <span className="mt-0.5 flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-white text-ink">
                   <Icon name={h.icon} className="h-5 w-5" />
                 </span>
                 <div>
-                  <h3 className="font-sans text-base font-semibold text-ink">{h.title}</h3>
+                  <h3 className="font-sans text-base font-bold text-ink">{h.title}</h3>
                   <p className="mt-1 max-w-md text-[15px] leading-relaxed text-ink-soft">{h.body}</p>
                 </div>
               </Reveal>
@@ -76,7 +76,7 @@ export function Prevention() {
         <Reveal className="lg:col-span-7" delay={80}>
           <div className="grid grid-cols-12 gap-3 sm:gap-4">
             <div className="col-span-7 row-span-2">
-              <div className="relative h-full min-h-[18rem] overflow-hidden rounded-[2rem] bg-[#E3B800] shadow-lift ring-1 ring-ink/5">
+              <div className="relative h-full min-h-[18rem] overflow-hidden rounded-[2rem] bg-sun">
                 <Picture
                   name="brush"
                   alt="An orange toothbrush loaded with green toothpaste on a yellow background"
@@ -88,7 +88,7 @@ export function Prevention() {
             </div>
 
             <div className="col-span-5">
-              <div className="relative aspect-[4/3.4] overflow-hidden rounded-[1.75rem] bg-ink shadow-soft ring-1 ring-ink/5">
+              <div className="relative aspect-[4/3.4] overflow-hidden rounded-[1.75rem] bg-ink">
                 <Picture
                   name="bite"
                   alt="Close-up of healthy teeth in a natural bite, held open with a cheek retractor"
@@ -100,12 +100,12 @@ export function Prevention() {
             </div>
 
             <div className="col-span-5">
-              <div className="flex h-full min-h-[9rem] flex-col justify-between rounded-[1.75rem] bg-ink p-5 text-white shadow-soft sm:p-6">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-coral text-ink-deep">
+              <div className="flex h-full min-h-[9rem] flex-col justify-between rounded-[1.75rem] bg-ink p-5 text-white sm:p-6">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-tangerine text-ink">
                   <Icon name="calendar" className="h-5 w-5" />
                 </span>
                 <p className="mt-6 font-display text-xl leading-snug tracking-tight sm:text-2xl">
-                  We will tell you how often <em className="italic text-coral">you</em> need
+                  We will tell you how often <em className="not-italic text-tangerine">you</em> need
                   to be seen.
                 </p>
               </div>

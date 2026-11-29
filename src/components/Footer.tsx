@@ -17,24 +17,24 @@ import {
 
 export function Footer() {
   return (
-    <footer className="relative overflow-hidden bg-ink-deep pb-28 pt-20 text-white/80 lg:pb-10">
+    <footer className="relative overflow-hidden bg-ink pb-28 pt-20 text-white/85 lg:pb-10">
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <a href="/">
               <Logo tone="light" />
             </a>
-            <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/60">
+            <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/75">
               A family-run private and NHS dental practice in Batley since 2008. Clear
               advice, honest costs and care at your pace.
             </p>
             <address className="mt-6 text-[15px] not-italic leading-relaxed">
-              <span className="block text-white">{ADDRESS.street}</span>
+              <span className="block font-semibold text-white">{ADDRESS.street}</span>
               <span className="block">{ADDRESS.locality}, {ADDRESS.region}</span>
               <span className="block">{ADDRESS.postcode}</span>
             </address>
             <div className="mt-5 flex flex-wrap gap-3">
-              <a href={PHONE_HREF} className="btn-coral !px-5 !py-3">
+              <a href={PHONE_HREF} className="btn-orange !px-5 !py-3">
                 <Icon name="phone" className="h-4 w-4" />
                 {PHONE_DISPLAY}
               </a>
@@ -51,13 +51,13 @@ export function Footer() {
           </div>
 
           <nav aria-label="Treatments" className="lg:col-span-3 lg:col-start-6">
-            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-teal-soft">
+            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-sun">
               Treatments
             </h2>
             <ul className="mt-5 space-y-3 text-[15px]">
               {TREATMENTS.map((t) => (
                 <li key={t.slug}>
-                  <a href={treatmentPath(t.slug)} className="transition hover:text-white">
+                  <a href={treatmentPath(t.slug)} className="transition hover:text-sun">
                     {t.name}
                   </a>
                 </li>
@@ -66,17 +66,17 @@ export function Footer() {
           </nav>
 
           <div className="lg:col-span-4">
-            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-teal-soft">
+            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-sun">
               Opening hours
             </h2>
             <dl className="mt-5 space-y-2.5 text-[15px]">
               {HOURS.map((h) => (
                 <div
                   key={h.day}
-                  className="flex justify-between gap-6 border-b border-white/10 pb-2.5 last:border-0"
+                  className="flex justify-between gap-6 border-b border-white/15 pb-2.5 last:border-0"
                 >
                   <dt>{h.day}</dt>
-                  <dd className={h.open ? "text-white" : "text-white/65"}>
+                  <dd className={h.open ? "text-white" : "text-white/70"}>
                     {h.open && h.close
                       ? `${formatTime(h.open)} – ${formatTime(h.close)}`
                       : "Closed"}
@@ -84,13 +84,13 @@ export function Footer() {
                 </div>
               ))}
             </dl>
-            <p className="mt-5 text-sm leading-relaxed text-white/55">
+            <p className="mt-5 text-sm leading-relaxed text-white/70">
               Dental problem when we are closed? Call{" "}
               <a
                 href={NHS_111_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-semibold text-white underline underline-offset-4"
+                className="font-semibold text-white underline decoration-tangerine decoration-2 underline-offset-4"
               >
                 NHS 111
               </a>{" "}
@@ -99,7 +99,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-16 flex flex-col gap-4 border-t border-white/10 pt-8 text-sm text-white/50 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-16 flex flex-col gap-4 border-t border-white/15 pt-8 text-sm text-white/65 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © <span suppressHydrationWarning>{new Date().getFullYear()}</span>{" "}
             {BUSINESS_LEGAL_NAME}. All rights reserved.
@@ -110,7 +110,7 @@ export function Footer() {
                 href={CQC_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition hover:text-white"
+                className="transition hover:text-sun"
               >
                 CQC inspection reports
               </a>
@@ -120,13 +120,13 @@ export function Footer() {
                 href={NHS_LISTING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition hover:text-white"
+                className="transition hover:text-sun"
               >
                 NHS listing
               </a>
             </li>
             <li>
-              <a href="/privacy/" className="transition hover:text-white">
+              <a href="/privacy/" className="transition hover:text-sun">
                 Privacy notice
               </a>
             </li>

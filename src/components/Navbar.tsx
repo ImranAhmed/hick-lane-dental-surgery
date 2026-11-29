@@ -31,10 +31,10 @@ export function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
         open
-          ? "border-b border-ink/10 bg-cream"
+          ? "border-b-2 border-ink bg-white"
           : scrolled
-            ? "border-b border-ink/10 bg-cream/85 shadow-[0_8px_30px_-18px_rgba(10,42,51,0.35)] backdrop-blur-xl"
-            : "border-b border-transparent bg-transparent"
+            ? "border-b-2 border-ink bg-white"
+            : "border-b-2 border-transparent bg-transparent"
       }`}
     >
       <div className="mx-auto flex h-[4.25rem] max-w-7xl items-center justify-between gap-4 px-5 sm:h-20 sm:px-8">
@@ -47,7 +47,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-full px-4 py-2 text-[15px] font-medium text-ink-soft transition hover:bg-ink/5 hover:text-ink"
+              className="rounded-full px-4 py-2 text-[15px] font-semibold text-ink transition hover:bg-ink hover:text-sun"
             >
               {link.label}
             </a>
@@ -57,9 +57,9 @@ export function Navbar() {
         <div className="flex items-center gap-2 sm:gap-3">
           <a
             href={PHONE_HREF}
-            className="hidden items-center gap-2 rounded-full px-3 py-2 text-[15px] font-semibold text-ink transition hover:bg-ink/5 md:inline-flex"
+            className="hidden items-center gap-2 rounded-full px-3 py-2 text-[15px] font-bold text-ink transition hover:bg-ink hover:text-sun md:inline-flex"
           >
-            <Icon name="phone" className="h-4 w-4 text-teal" />
+            <Icon name="phone" className="h-4 w-4 text-ink" />
             {PHONE_DISPLAY}
           </a>
           <a href="/#book" className="btn-ink hidden !px-5 !py-2.5 sm:inline-flex">
@@ -67,7 +67,7 @@ export function Navbar() {
           </a>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-ink/10 bg-white/70 text-ink backdrop-blur transition hover:bg-white lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-ink text-sun transition hover:bg-ink-deep lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -90,22 +90,22 @@ export function Navbar() {
             className="overflow-hidden lg:hidden"
           >
             <nav aria-label="Mobile" className="mx-auto max-w-7xl px-5 pb-8 pt-2 sm:px-8">
-              <ul className="divide-y divide-ink/10">
+              <ul className="divide-y-2 divide-ink/15">
                 {NAV_LINKS.map((link) => (
                   <li key={link.href}>
                     <a
                       href={link.href}
                       onClick={() => setOpen(false)}
-                      className="flex items-center justify-between py-4 font-display text-2xl font-medium text-ink"
+                      className="flex items-center justify-between py-4 font-display text-3xl font-bold tracking-tight text-ink"
                     >
                       {link.label}
-                      <Icon name="arrow" className="h-5 w-5 text-teal" />
+                      <Icon name="arrow" className="h-5 w-5 text-ink" />
                     </a>
                   </li>
                 ))}
               </ul>
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                <a href="/#book" onClick={() => setOpen(false)} className="btn-coral">
+                <a href="/#book" onClick={() => setOpen(false)} className="btn-orange">
                   Book appointment
                 </a>
                 <a href={PHONE_HREF} className="btn-ghost">

@@ -3,28 +3,28 @@ export default {
   content: ["./index.html", "./src/**/*.{js,ts,jsx,tsx}"],
   theme: {
     extend: {
+      // Palette taken from the toothbrush photo: flat mustard, orange and mint.
       colors: {
         ink: {
-          DEFAULT: "#0A2A33",
-          deep: "#061C22",
-          soft: "#355560",
-          mute: "#5F7C86",
+          DEFAULT: "#1B1503",
+          deep: "#120E02",
+          soft: "#33290A",
+          mute: "#483F14",
         },
-        teal: {
-          DEFAULT: "#0E8A8C",
-          bright: "#14A3A3",
-          deep: "#0A6468",
-          soft: "#CFEBE8",
-          mist: "#EAF6F4",
+        sun: {
+          DEFAULT: "#D9AE00",
+          deep: "#BE9700",
+          soft: "#E8C640",
+          pale: "#FDF5D3",
         },
-        cream: {
-          DEFAULT: "#FBF8F3",
-          warm: "#F4EEE4",
+        tangerine: {
+          DEFAULT: "#EE6A00",
+          deep: "#D25A00",
+          soft: "#FFD6B3",
         },
-        coral: {
-          DEFAULT: "#FF7A59",
-          deep: "#E85F3D",
-          soft: "#FFE4DB",
+        mint: {
+          DEFAULT: "#8CCBA5",
+          deep: "#6DB58C",
         },
       },
       fontFamily: {
@@ -37,25 +37,22 @@ export default {
           "sans-serif",
         ],
         display: [
-          '"Fraunces Variable"',
-          "ui-serif",
-          "Georgia",
-          "Cambria",
-          "serif",
+          '"Bricolage Grotesque Variable"',
+          '"Plus Jakarta Sans Variable"',
+          "ui-sans-serif",
+          "system-ui",
+          "sans-serif",
         ],
       },
       boxShadow: {
-        soft: "0 1px 2px rgba(10,42,51,0.04), 0 12px 32px -12px rgba(10,42,51,0.14)",
-        lift: "0 2px 4px rgba(10,42,51,0.05), 0 24px 56px -16px rgba(10,42,51,0.28)",
+        // Flat design: no card shadows. `lift` is only for floating labels.
+        soft: "none",
+        lift: "0 10px 24px -12px rgba(60,40,0,0.4)",
       },
       keyframes: {
         rise: {
           "0%": { opacity: "0", transform: "translateY(18px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
-        },
-        float: {
-          "0%, 100%": { transform: "translateY(0)" },
-          "50%": { transform: "translateY(-10px)" },
         },
         pulseDot: {
           "0%": { boxShadow: "0 0 0 0 rgba(34,197,94,0.55)" },
@@ -65,8 +62,6 @@ export default {
       },
       animation: {
         rise: "rise 0.8s cubic-bezier(0.22, 1, 0.36, 1) both",
-        float: "float 7s ease-in-out infinite",
-        "float-slow": "float 10s ease-in-out infinite",
         "pulse-dot": "pulseDot 2s ease-out infinite",
       },
     },
