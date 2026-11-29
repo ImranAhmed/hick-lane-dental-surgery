@@ -38,19 +38,19 @@ export function Practice() {
               </div>
             </div>
             {/* Panoramic X-ray inset */}
-            <div className="absolute -right-2 -top-6 w-40 rotate-3 overflow-hidden rounded-2xl border-4 border-sun bg-black sm:-right-4 sm:w-52 lg:-right-8 lg:w-60">
+            <div className="absolute -right-2 -top-6 w-40 rotate-3 overflow-hidden rounded-2xl border-4 border-mint bg-black sm:-right-4 sm:w-52 lg:-right-8 lg:w-60">
               <Picture
                 name="xray"
                 alt="Panoramic dental X-ray showing a full set of upper and lower teeth"
                 sizes="(min-width: 1024px) 240px, (min-width: 640px) 208px, 160px"
                 className="aspect-[4/3] w-full object-cover"
               />
-              <span className="absolute bottom-2 left-2 rounded-full bg-sun px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-ink">
+              <span className="absolute bottom-2 left-2 rounded-full bg-mint px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-ink">
                 Panoramic X-ray
               </span>
             </div>
             <div className="absolute -bottom-5 left-5 flex items-center gap-3 rounded-2xl bg-white px-4 py-3 text-ink sm:left-8">
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-tangerine text-ink">
+              <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-azure text-ink">
                 <Icon name="scan" className="h-5 w-5" />
               </span>
               <span className="text-sm font-semibold leading-tight">
@@ -65,7 +65,7 @@ export function Practice() {
 
         <div className="lg:col-span-6 lg:pl-6">
           <Reveal>
-            <p className="eyebrow !text-sun">The practice</p>
+            <p className="eyebrow !text-mint">The practice</p>
             <h2 className="mt-5 text-balance text-4xl leading-[1.05] tracking-[-0.02em] sm:text-5xl lg:text-[3.4rem]">
               Dentistry that{" "}
               <em className="hl">explains itself.</em>
@@ -80,7 +80,7 @@ export function Practice() {
           <ul className="mt-10 space-y-6">
             {points.map((p, i) => (
               <Reveal as="li" key={p.title} delay={i * 90} className="flex gap-5">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-sun text-ink">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-mint text-ink">
                   <Icon name={p.icon} className="h-6 w-6" />
                 </span>
                 <div>
@@ -94,7 +94,7 @@ export function Practice() {
           </ul>
 
           <Reveal delay={200} className="mt-10 flex flex-col gap-3 sm:flex-row">
-            <a href="#book" className="btn-orange">
+            <a href="#book" className="btn-primary">
               Book your visit
               <Icon name="arrow" className="h-4 w-4" />
             </a>

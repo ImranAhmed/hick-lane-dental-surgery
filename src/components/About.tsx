@@ -8,13 +8,13 @@ const facts = [
   { value: "Family-run", label: `Led by ${DENTISTS[0]} and ${DENTISTS[1]} since ${LED_SINCE_YEAR}` },
 ];
 
-const FACT_TONES = ["bg-sun-pale", "bg-tangerine", "bg-mint"];
+const FACT_TONES = ["bg-white", "bg-azure", "bg-mint"];
 
 export function About() {
   return (
     <section
       id="about"
-      className="relative bg-white py-20 sm:py-28"
+      className="relative bg-sun-pale py-20 sm:py-28"
       aria-labelledby="about-heading"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
@@ -56,20 +56,20 @@ export function About() {
         <div className="mt-14 grid gap-5 lg:grid-cols-12">
           <Reveal className="lg:col-span-7">
             <div className="relative h-full overflow-hidden rounded-[2rem] bg-ink p-8 text-white sm:p-11">
-              <span className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-tangerine text-ink-deep">
+              <span className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-azure text-ink-deep">
                 <Icon name="pin" className="h-6 w-6" />
               </span>
               <p className="relative mt-8 font-display text-2xl font-semibold leading-snug tracking-tight sm:text-[2rem] sm:leading-[1.25]">
                 Situated on Hick Lane in the historic market town of Batley, our purpose-built
                 facility has been serving{" "}
-                <em className="not-italic text-tangerine">generations of families</em> with quality
+                <em className="not-italic text-azure">generations of families</em> with quality
                 general and cosmetic dental treatments for almost two decades.
               </p>
             </div>
           </Reveal>
 
           <Reveal delay={100} className="lg:col-span-5">
-            <div className="h-full rounded-[2rem] bg-sun-pale p-8 sm:p-10">
+            <div className="h-full rounded-[2rem] bg-white p-8 sm:p-10">
               <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-ink">
                 <Icon name="heart" className="h-6 w-6" />
               </span>

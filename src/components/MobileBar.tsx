@@ -8,7 +8,7 @@ export function MobileBar() {
       <div className="mx-auto flex max-w-md items-stretch gap-2 rounded-[1.6rem] bg-ink p-2">
         <a
           href={PHONE_HREF}
-          className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-tangerine px-4 py-3 text-[15px] font-bold text-ink"
+          className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-azure px-4 py-3 text-[15px] font-bold text-ink"
         >
           <Icon name="phone" className="h-[18px] w-[18px]" />
           Call

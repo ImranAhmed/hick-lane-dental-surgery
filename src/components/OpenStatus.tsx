@@ -27,7 +27,7 @@ export function OpenStatusPill({ className = "", compact = false }: Props) {
     <span className={`inline-flex items-center gap-2.5 ${className}`} aria-live="polite">
       <span
         className={`h-2.5 w-2.5 shrink-0 rounded-full ${
-          status === null ? "bg-ink/20" : open ? "animate-pulse-dot bg-green-500" : "bg-tangerine"
+          status === null ? "bg-ink/20" : open ? "animate-pulse-dot bg-green-500" : "bg-azure"
         }`}
         aria-hidden="true"
       />

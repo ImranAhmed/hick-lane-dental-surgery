@@ -17,10 +17,10 @@ export default {
           soft: "#E8C640",
           pale: "#FDF5D3",
         },
-        tangerine: {
-          DEFAULT: "#EE6A00",
-          deep: "#D25A00",
-          soft: "#FFD6B3",
+        azure: {
+          DEFAULT: "#7DB7FF",
+          deep: "#5FA3F5",
+          soft: "#DCEBFF",
         },
         mint: {
           DEFAULT: "#8CCBA5",

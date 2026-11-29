@@ -31,9 +31,9 @@ function SmallCard({ slug, className = "", delay = 0 }: { slug: string; classNam
     <Reveal delay={delay} className={className}>
       <a
         href={treatmentPath(t.slug)}
-        className="group flex h-full min-h-[15rem] flex-col justify-between rounded-[1.75rem] bg-white p-6 transition duration-300 hover:-translate-y-1"
+        className="group flex h-full min-h-[15rem] flex-col justify-between rounded-[1.75rem] bg-sun-pale p-6 transition duration-300 hover:-translate-y-1"
       >
-        <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-ink transition group-hover:bg-tangerine">
+        <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-ink transition group-hover:bg-azure">
           <Icon name={t.icon} className="h-6 w-6" />
         </span>
         <div className="mt-10">
@@ -54,7 +54,7 @@ export function TreatmentsGrid() {
   const emergency = getTreatment("emergency")!;
 
   return (
-    <section id="treatments" className="relative bg-sun-pale py-20 sm:py-28">
+    <section id="treatments" className="relative bg-white py-20 sm:py-28">
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <Reveal className="grid items-end gap-6 lg:grid-cols-12">
           <div className="lg:col-span-7">
@@ -74,10 +74,10 @@ export function TreatmentsGrid() {
           <Reveal className="sm:col-span-2 lg:row-span-2">
             <a
               href={treatmentPath(checkups.slug)}
-              className="group relative flex h-full min-h-[24rem] flex-col justify-between overflow-hidden rounded-[1.75rem] bg-tangerine p-7 text-ink transition duration-300 hover:-translate-y-1 sm:p-9"
+              className="group relative flex h-full min-h-[24rem] flex-col justify-between overflow-hidden rounded-[1.75rem] bg-azure p-7 text-ink transition duration-300 hover:-translate-y-1 sm:p-9"
             >
               <div className="relative flex items-start justify-between">
-                <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-ink text-sun">
+                <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-ink text-mint">
                   <Icon name={checkups.icon} className="h-7 w-7" />
                 </span>
                 <span className={`${arrowBtn} bg-ink text-white`}>
@@ -109,7 +109,7 @@ export function TreatmentsGrid() {
               className="group relative flex h-full min-h-[15rem] flex-col justify-between gap-8 overflow-hidden rounded-[1.75rem] bg-ink p-7 transition duration-300 hover:-translate-y-1 sm:flex-row sm:items-end"
             >
               <div className="max-w-sm">
-                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-tangerine text-ink">
+                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-azure text-ink">
                   <Icon name={emergency.icon} className="h-6 w-6" />
                 </span>
                 <div className="mt-8">
@@ -118,7 +118,7 @@ export function TreatmentsGrid() {
               </div>
               <div className="flex shrink-0 items-center gap-3">
                 <span className="text-sm font-semibold text-white">Emergency advice</span>
-                <span className={`${arrowBtn} bg-tangerine text-ink`}>
+                <span className={`${arrowBtn} bg-azure text-ink`}>
                   <Icon name="arrow" className="h-5 w-5" />
                 </span>
               </div>
@@ -142,7 +142,7 @@ export function TreatmentsGrid() {
                 <div className="max-w-sm">
                   <CardText t={whitening} />
                 </div>
-                <span className={`${arrowBtn} bg-tangerine text-ink`}>
+                <span className={`${arrowBtn} bg-azure text-ink`}>
                   <Icon name="arrow" className="h-5 w-5" />
                 </span>
               </div>

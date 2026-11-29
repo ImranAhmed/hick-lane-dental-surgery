@@ -34,7 +34,7 @@ export function Footer() {
               <span className="block">{ADDRESS.postcode}</span>
             </address>
             <div className="mt-5 flex flex-wrap gap-3">
-              <a href={PHONE_HREF} className="btn-orange !px-5 !py-3">
+              <a href={PHONE_HREF} className="btn-primary !px-5 !py-3">
                 <Icon name="phone" className="h-4 w-4" />
                 {PHONE_DISPLAY}
               </a>
@@ -51,13 +51,13 @@ export function Footer() {
           </div>
 
           <nav aria-label="Treatments" className="lg:col-span-3 lg:col-start-6">
-            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-sun">
+            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-mint">
               Treatments
             </h2>
             <ul className="mt-5 space-y-3 text-[15px]">
               {TREATMENTS.map((t) => (
                 <li key={t.slug}>
-                  <a href={treatmentPath(t.slug)} className="transition hover:text-sun">
+                  <a href={treatmentPath(t.slug)} className="transition hover:text-mint">
                     {t.name}
                   </a>
                 </li>
@@ -66,7 +66,7 @@ export function Footer() {
           </nav>
 
           <div className="lg:col-span-4">
-            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-sun">
+            <h2 className="font-sans text-xs font-bold uppercase tracking-[0.2em] text-mint">
               Opening hours
             </h2>
             <dl className="mt-5 space-y-2.5 text-[15px]">
@@ -90,7 +90,7 @@ export function Footer() {
                 href={NHS_111_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-semibold text-white underline decoration-tangerine decoration-2 underline-offset-4"
+                className="font-semibold text-white underline decoration-azure decoration-2 underline-offset-4"
               >
                 NHS 111
               </a>{" "}
@@ -110,7 +110,7 @@ export function Footer() {
                 href={CQC_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition hover:text-sun"
+                className="transition hover:text-mint"
               >
                 CQC inspection reports
               </a>
@@ -120,13 +120,13 @@ export function Footer() {
                 href={NHS_LISTING_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition hover:text-sun"
+                className="transition hover:text-mint"
               >
                 NHS listing
               </a>
             </li>
             <li>
-              <a href="/privacy/" className="transition hover:text-sun">
+              <a href="/privacy/" className="transition hover:text-mint">
                 Privacy notice
               </a>
             </li>

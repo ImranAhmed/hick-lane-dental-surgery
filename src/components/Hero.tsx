@@ -13,7 +13,7 @@ const reassurance = [
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-sun-pale pb-16 pt-28 sm:pt-32 lg:pb-24 lg:pt-36">
+    <section className="relative overflow-hidden bg-white pb-16 pt-28 sm:pt-32 lg:pb-24 lg:pt-36">
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-7">
           <p className="eyebrow animate-rise">Dentist in Batley, West Yorkshire</p>
@@ -54,7 +54,7 @@ export function Hero() {
           >
             {reassurance.map((item) => (
               <li key={item} className="flex items-start gap-3 text-[15px] font-medium text-ink">
-                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-ink text-sun">
+                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-ink text-mint">
                   <Icon name="check" className="h-3 w-3" strokeWidth={3} />
                 </span>
                 {item === reassurance[0] ? (
@@ -91,7 +91,7 @@ export function Hero() {
           </div>
 
           <div
-            className="absolute -left-2 -top-6 flex h-28 w-28 -rotate-[10deg] items-center justify-center rounded-full bg-tangerine text-center font-display text-[15px] font-extrabold uppercase leading-[1.05] tracking-tight text-ink sm:-left-8 sm:h-32 sm:w-32 sm:text-[17px]"
+            className="absolute -left-2 -top-6 flex h-28 w-28 -rotate-[10deg] items-center justify-center rounded-full bg-azure text-center font-display text-[15px] font-extrabold uppercase leading-[1.05] tracking-tight text-ink sm:-left-8 sm:h-32 sm:w-32 sm:text-[17px]"
             aria-hidden="true"
           >
             NHS
@@ -122,7 +122,7 @@ export function Hero() {
           </a>
 
           <div className="absolute -bottom-4 right-6 hidden items-center gap-2 rounded-full bg-ink px-5 py-3 text-sm font-semibold text-white sm:flex">
-            <Icon name="pin" className="h-4 w-4 text-tangerine" />
+            <Icon name="pin" className="h-4 w-4 text-azure" />
             17 Hick Lane, WF17 5TD
           </div>
         </div>

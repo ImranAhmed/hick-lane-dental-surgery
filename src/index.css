@@ -15,7 +15,7 @@
     text-rendering: optimizeLegibility;
   }
   ::selection {
-    @apply bg-ink text-sun;
+    @apply bg-ink text-mint;
   }
   /* Ink ring with a white halo so it reads on yellow, white and dark sections. */
   :focus-visible {
@@ -47,19 +47,19 @@
   }
   .eyebrow::before {
     content: "";
-    @apply h-2.5 w-2.5 rounded-full bg-tangerine;
+    @apply h-2.5 w-2.5 rounded-full bg-azure;
   }
   .btn {
     @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3.5 text-[15px] font-bold transition duration-200 active:scale-[0.98];
   }
-  .btn-orange {
-    @apply btn bg-tangerine text-ink hover:bg-tangerine-deep;
+  .btn-primary {
+    @apply btn bg-azure text-ink hover:bg-azure-deep;
   }
   .btn-ink {
     @apply btn bg-ink text-white hover:bg-ink-deep;
   }
   .btn-ghost {
-    @apply btn border-2 border-ink bg-transparent text-ink hover:bg-ink hover:text-sun;
+    @apply btn border-2 border-ink bg-transparent text-ink hover:bg-ink hover:text-mint;
   }
   .btn-ghost-light {
     @apply btn border-2 border-white/80 bg-transparent text-white hover:bg-white hover:text-ink;
@@ -99,10 +99,10 @@
   }
   .prose-dental li::before {
     content: "";
-    @apply absolute left-0 top-[0.62em] h-2.5 w-2.5 rounded-full bg-tangerine;
+    @apply absolute left-0 top-[0.62em] h-2.5 w-2.5 rounded-full bg-azure;
   }
   .prose-dental a {
-    @apply font-semibold text-ink underline decoration-tangerine decoration-2 underline-offset-4 hover:bg-sun-soft;
+    @apply font-semibold text-ink underline decoration-azure decoration-2 underline-offset-4 hover:bg-sun-soft;
   }
 }
 

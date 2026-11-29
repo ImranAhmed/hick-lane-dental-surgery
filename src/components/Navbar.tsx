@@ -71,7 +71,7 @@ export function Navbar() {
             <a
               key={link.href}
               href={link.href}
-              className="rounded-full px-4 py-2 text-[15px] font-semibold text-ink transition hover:bg-ink hover:text-sun"
+              className="rounded-full px-4 py-2 text-[15px] font-semibold text-ink transition hover:bg-ink hover:text-mint"
             >
               {link.label}
             </a>
@@ -81,7 +81,7 @@ export function Navbar() {
         <div className="flex items-center gap-2 sm:gap-3">
           <a
             href={PHONE_HREF}
-            className="hidden items-center gap-2 rounded-full px-3 py-2 text-[15px] font-bold text-ink transition hover:bg-ink hover:text-sun md:inline-flex"
+            className="hidden items-center gap-2 rounded-full px-3 py-2 text-[15px] font-bold text-ink transition hover:bg-ink hover:text-mint md:inline-flex"
           >
             <Icon name="phone" className="h-4 w-4 text-ink" />
             {PHONE_DISPLAY}
@@ -91,7 +91,7 @@ export function Navbar() {
           </a>
           <button
             type="button"
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-ink text-sun transition hover:bg-ink-deep lg:hidden"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-ink text-mint transition hover:bg-ink-deep lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -129,7 +129,7 @@ export function Navbar() {
                 ))}
               </ul>
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                <a href="/#book" onClick={(e) => onMenuLinkClick(e, "/#book")} className="btn-orange">
+                <a href="/#book" onClick={(e) => onMenuLinkClick(e, "/#book")} className="btn-primary">
                   Book appointment
                 </a>
                 <a href={PHONE_HREF} className="btn-ghost">

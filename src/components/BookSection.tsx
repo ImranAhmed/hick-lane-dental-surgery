@@ -55,7 +55,7 @@ function ContactForm() {
         role="status"
         className="flex min-h-[26rem] flex-col items-center justify-center rounded-[2rem] bg-white p-10 text-center"
       >
-        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-tangerine text-ink">
+        <span className="flex h-16 w-16 items-center justify-center rounded-full bg-azure text-ink">
           <Icon name="check" className="h-8 w-8" strokeWidth={2.5} />
         </span>
         <h3 className="mt-6 font-display text-3xl tracking-tight">Request received</h3>
@@ -169,7 +169,7 @@ function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="btn-orange mt-7 w-full !py-4 text-base disabled:pointer-events-none disabled:opacity-60"
+        className="btn-primary mt-7 w-full !py-4 text-base disabled:pointer-events-none disabled:opacity-60"
       >
         {status === "submitting" ? "Sending…" : "Request my appointment"}
         {status !== "submitting" && <Icon name="arrow" className="h-4 w-4" />}
@@ -178,7 +178,7 @@ function ContactForm() {
       {status === "error" && (
         <p
           role="alert"
-          className="mt-4 rounded-2xl bg-tangerine-soft px-4 py-3 text-sm leading-relaxed text-ink"
+          className="mt-4 rounded-2xl bg-azure-soft px-4 py-3 text-sm leading-relaxed text-ink"
         >
           Sorry, that did not send. Please try again or call us on{" "}
           <a href={PHONE_HREF} className="font-semibold underline underline-offset-4">
@@ -193,7 +193,7 @@ function ContactForm() {
 
 export function BookSection() {
   return (
-    <section id="book" className="relative overflow-hidden bg-tangerine py-20 text-ink sm:py-28">
+    <section id="book" className="relative overflow-hidden bg-azure py-20 text-ink sm:py-28">
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-5">
           <p className="eyebrow before:bg-ink">Book an appointment</p>
@@ -209,11 +209,11 @@ export function BookSection() {
             href={PHONE_HREF}
             className="group mt-9 flex max-w-sm items-center gap-4 rounded-3xl bg-ink p-5 text-white transition hover:bg-ink-deep"
           >
-            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-tangerine text-ink">
+            <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-azure text-ink">
               <Icon name="phone" className="h-6 w-6" />
             </span>
             <span>
-              <span className="block text-xs font-bold uppercase tracking-[0.18em] text-sun">
+              <span className="block text-xs font-bold uppercase tracking-[0.18em] text-mint">
                 Call the practice
               </span>
               <span className="mt-1 block font-display text-3xl tracking-tight">
@@ -229,7 +229,7 @@ export function BookSection() {
               "Dental emergency? Phone rather than use the form",
             ].map((t) => (
               <li key={t} className="flex items-start gap-3">
-                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-ink text-sun">
+                <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-ink text-mint">
                   <Icon name="check" className="h-3 w-3" strokeWidth={3} />
                 </span>
                 {t}

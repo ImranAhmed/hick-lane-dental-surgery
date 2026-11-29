@@ -11,7 +11,7 @@ export function FaqList({ faqs }: { faqs: readonly Faq[] }) {
             <h3 className="font-display text-lg font-bold leading-snug tracking-tight text-ink sm:text-xl">
               {item.q}
             </h3>
-            <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-sun text-ink transition duration-300 group-open:rotate-45 group-open:bg-ink group-open:text-mint">
+            <span className="mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-mint text-ink transition duration-300 group-open:rotate-45 group-open:bg-ink group-open:text-mint">
               <Icon name="plus" className="h-4 w-4" strokeWidth={2.2} />
             </span>
           </summary>

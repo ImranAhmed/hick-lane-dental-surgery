@@ -76,7 +76,7 @@ export function Prevention() {
         <Reveal className="lg:col-span-7" delay={80}>
           <div className="grid grid-cols-12 gap-3 sm:gap-4">
             <div className="col-span-7 row-span-2">
-              <div className="relative h-full min-h-[18rem] overflow-hidden rounded-[2rem] bg-sun">
+              <div className="relative h-full min-h-[18rem] overflow-hidden rounded-[2rem] bg-mint">
                 <Picture
                   name="brush"
                   alt="An orange toothbrush loaded with green toothpaste on a yellow background"
@@ -101,11 +101,11 @@ export function Prevention() {
 
             <div className="col-span-5">
               <div className="flex h-full min-h-[9rem] flex-col justify-between rounded-[1.75rem] bg-ink p-5 text-white sm:p-6">
-                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-tangerine text-ink">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-azure text-ink">
                   <Icon name="calendar" className="h-5 w-5" />
                 </span>
                 <p className="mt-6 font-display text-xl leading-snug tracking-tight sm:text-2xl">
-                  We will tell you how often <em className="not-italic text-tangerine">you</em> need
+                  We will tell you how often <em className="not-italic text-azure">you</em> need
                   to be seen.
                 </p>
               </div>

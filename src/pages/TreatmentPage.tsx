@@ -50,7 +50,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
           <div className="mt-10 grid items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-6">
               <span
-                className="inline-flex h-14 w-14 animate-rise items-center justify-center rounded-2xl bg-tangerine text-ink"
+                className="inline-flex h-14 w-14 animate-rise items-center justify-center rounded-2xl bg-azure text-ink"
               >
                 <Icon name={t.icon} className="h-7 w-7" />
               </span>
@@ -128,7 +128,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
                     key={s.title}
                     className="rounded-3xl bg-sun-pale p-6 !pl-6 before:hidden"
                   >
-                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-ink font-display text-base font-bold text-sun">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-full bg-ink font-display text-base font-bold text-mint">
                       {i + 1}
                     </span>
                     <h3 className="!mt-4 font-display !text-xl">{s.title}</h3>
@@ -152,7 +152,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
                       : "Call us or send a request. We will explain your options and the cost before anything begins."}
                   </p>
                   <div className="mt-6 flex flex-col gap-3">
-                    <a href={PHONE_HREF} className="btn-orange">
+                    <a href={PHONE_HREF} className="btn-primary">
                       <Icon name="phone" className="h-4 w-4" />
                       Call {PHONE_DISPLAY}
                     </a>
@@ -219,7 +219,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
                   href={treatmentPath(r.slug)}
                   className="group flex h-full flex-col rounded-[1.75rem] bg-sun-pale p-6 transition duration-300 hover:-translate-y-1"
                 >
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-ink transition group-hover:bg-tangerine">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-mint text-ink transition group-hover:bg-azure">
                     <Icon name={r.icon} className="h-6 w-6" />
                   </span>
                   <h3 className="mt-6 font-display text-2xl tracking-tight">{r.name}</h3>
@@ -238,7 +238,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
       {/* CTA band */}
       <section className="px-5 pb-24 sm:px-8 lg:pb-28">
         <Reveal>
-          <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.25rem] bg-tangerine p-8 text-ink sm:p-14">
+          <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.25rem] bg-azure p-8 text-ink sm:p-14">
             <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
               <div className="max-w-xl">
                 <h2 className="text-balance text-3xl leading-tight tracking-tight sm:text-5xl">

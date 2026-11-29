@@ -30,7 +30,7 @@ export function HoursTable() {
             <dt className="flex items-center gap-2.5">
               {h.day}
               {today && (
-                <span className="rounded-full bg-tangerine px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-ink">
+                <span className="rounded-full bg-azure px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-ink">
                   Today
                 </span>
               )}
@@ -66,7 +66,7 @@ function MapEmbed() {
             className="absolute inset-0 opacity-70 [background-image:linear-gradient(to_right,rgba(27,21,3,0.12)_1px,transparent_1px),linear-gradient(to_bottom,rgba(27,21,3,0.12)_1px,transparent_1px)] [background-size:36px_36px]"
             aria-hidden="true"
           />
-          <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-tangerine text-ink">
+          <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-azure text-ink">
             <Icon name="pin" className="h-8 w-8" />
           </span>
           <p className="relative mt-5 font-display text-3xl font-bold tracking-tight">17 Hick Lane, Batley</p>
@@ -117,7 +117,7 @@ export function Visit() {
           <Reveal className="lg:col-span-5">
             <div className="h-full rounded-[1.75rem] bg-sun-pale p-7 sm:p-9">
               <div className="flex items-start gap-4">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-sun">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-mint">
                   <Icon name="clock" className="h-6 w-6" />
                 </span>
                 <div>
@@ -161,9 +161,9 @@ export function Visit() {
         </div>
 
         <Reveal delay={80} className="mt-5">
-          <div className="flex flex-col gap-4 rounded-[1.75rem] bg-tangerine p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
+          <div className="flex flex-col gap-4 rounded-[1.75rem] bg-azure p-6 sm:flex-row sm:items-center sm:justify-between sm:p-8">
             <div className="flex items-start gap-4">
-              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-tangerine">
+              <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-ink text-azure">
                 <Icon name="bolt" className="h-6 w-6" />
               </span>
               <div>
