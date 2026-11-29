@@ -30,10 +30,6 @@ export function Journey() {
         </Reveal>
 
         <ol className="relative mt-16 grid gap-5 md:grid-cols-3">
-          <div
-            className="pointer-events-none absolute left-[16%] right-[16%] top-14 hidden h-px bg-gradient-to-r from-transparent via-teal/40 to-transparent md:block"
-            aria-hidden="true"
-          />
           {steps.map((s, i) => (
             <Reveal as="li" key={s.title} delay={i * 110}>
               <div className="relative h-full rounded-[1.75rem] border border-ink/10 bg-white p-8 shadow-soft">

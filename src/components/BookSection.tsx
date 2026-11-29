@@ -194,14 +194,6 @@ function ContactForm() {
 export function BookSection() {
   return (
     <section id="book" className="relative overflow-hidden bg-ink py-20 text-white sm:py-28">
-      <div
-        className="pointer-events-none absolute -right-32 -top-32 h-[34rem] w-[34rem] rounded-full bg-teal/35 blur-[130px]"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute -bottom-40 -left-24 h-[26rem] w-[26rem] rounded-full bg-coral/20 blur-[130px]"
-        aria-hidden="true"
-      />
       <div className="relative mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-5">
           <p className="eyebrow !text-teal-soft">Book an appointment</p>

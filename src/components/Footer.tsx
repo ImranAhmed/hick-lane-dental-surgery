@@ -18,10 +18,6 @@ import {
 export function Footer() {
   return (
     <footer className="relative overflow-hidden bg-ink-deep pb-28 pt-20 text-white/80 lg:pb-10">
-      <div
-        className="pointer-events-none absolute -right-40 -top-40 h-[28rem] w-[28rem] rounded-full bg-teal/25 blur-[120px]"
-        aria-hidden="true"
-      />
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-4">

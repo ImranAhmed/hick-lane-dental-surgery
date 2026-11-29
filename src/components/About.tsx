@@ -54,10 +54,6 @@ export function About() {
         <div className="mt-14 grid gap-5 lg:grid-cols-12">
           <Reveal className="lg:col-span-7">
             <div className="relative h-full overflow-hidden rounded-[2rem] bg-ink p-8 text-white shadow-lift sm:p-11">
-              <div
-                className="absolute -right-20 -top-20 h-64 w-64 rounded-full bg-teal/40 blur-3xl"
-                aria-hidden="true"
-              />
               <span className="relative flex h-12 w-12 items-center justify-center rounded-2xl bg-coral text-ink-deep">
                 <Icon name="pin" className="h-6 w-6" />
               </span>

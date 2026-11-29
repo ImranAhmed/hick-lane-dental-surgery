@@ -74,20 +74,8 @@ export function TreatmentsGrid() {
           <Reveal className="sm:col-span-2 lg:row-span-2">
             <a
               href={treatmentPath(checkups.slug)}
-              className="group relative flex h-full min-h-[24rem] flex-col justify-between overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-teal-deep via-teal to-teal-bright p-7 text-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift sm:p-9"
+              className="group relative flex h-full min-h-[24rem] flex-col justify-between overflow-hidden rounded-[1.75rem] bg-teal-deep p-7 text-white shadow-soft transition duration-300 hover:-translate-y-1 hover:shadow-lift sm:p-9"
             >
-              <div
-                className="absolute -right-24 -top-24 h-80 w-80 rounded-full border border-white/20"
-                aria-hidden="true"
-              />
-              <div
-                className="absolute -right-10 -top-10 h-56 w-56 rounded-full border border-white/20"
-                aria-hidden="true"
-              />
-              <div
-                className="absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-white/10 blur-2xl"
-                aria-hidden="true"
-              />
               <div className="relative flex items-start justify-between">
                 <span className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white/15 backdrop-blur">
                   <Icon name={checkups.icon} className="h-7 w-7" />
@@ -172,10 +160,6 @@ export function TreatmentsGrid() {
           {/* Help CTA */}
           <Reveal delay={120} className="sm:col-span-2 lg:col-span-3">
             <div className="relative flex h-full min-h-[15rem] flex-col justify-between gap-6 overflow-hidden rounded-[1.75rem] bg-ink p-7 text-white shadow-soft sm:flex-row sm:items-center sm:p-9">
-              <div
-                className="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-teal/40 blur-3xl"
-                aria-hidden="true"
-              />
               <div className="relative max-w-md">
                 <h3 className="font-display text-3xl font-medium leading-tight tracking-tight">
                   Not sure what you need?

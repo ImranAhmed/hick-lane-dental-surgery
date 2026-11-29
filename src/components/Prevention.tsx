@@ -28,10 +28,6 @@ export function Prevention() {
       className="relative overflow-hidden bg-cream-warm py-20 sm:py-28"
       aria-labelledby="prevention-heading"
     >
-      <div
-        className="pointer-events-none absolute -right-32 top-10 h-[26rem] w-[26rem] rounded-full bg-coral/15 blur-[120px]"
-        aria-hidden="true"
-      />
       <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         {/* Copy */}
         <div className="lg:col-span-5">

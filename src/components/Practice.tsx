@@ -23,24 +23,10 @@ const points: { icon: IconName; title: string; body: string }[] = [
 export function Practice() {
   return (
     <section id="practice" className="relative overflow-hidden bg-ink-deep py-20 text-white sm:py-28">
-      <div
-        className="pointer-events-none absolute -left-40 top-20 h-[36rem] w-[36rem] rounded-full bg-teal/30 blur-[140px]"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute -bottom-40 right-0 h-[28rem] w-[28rem] rounded-full bg-coral/15 blur-[140px]"
-        aria-hidden="true"
-      />
-      <div className="grain pointer-events-none absolute inset-0 opacity-[0.06] mix-blend-screen" aria-hidden="true" />
-
       <div className="relative mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
         <Reveal className="lg:col-span-6">
           <div className="relative">
-            <div
-              className="absolute -inset-3 rounded-[2.5rem] bg-gradient-to-br from-teal-bright/50 via-transparent to-coral/30 opacity-60 blur-xl"
-              aria-hidden="true"
-            />
-            <div className="relative overflow-hidden rounded-[2rem] ring-1 ring-white/15 shadow-glow">
+            <div className="relative overflow-hidden rounded-[2rem] ring-1 ring-white/15">
               <div className="aspect-[4/3.3]">
                 <Picture
                   name="imaging"
@@ -50,10 +36,6 @@ export function Practice() {
                   style={{ objectPosition: "50% 50%" }}
                 />
               </div>
-              <div
-                className="absolute inset-0 bg-gradient-to-t from-ink-deep/50 to-transparent"
-                aria-hidden="true"
-              />
             </div>
             {/* Panoramic X-ray inset */}
             <div className="absolute -right-2 -top-6 w-40 rotate-3 overflow-hidden rounded-2xl border border-white/25 bg-black shadow-lift ring-1 ring-black/40 sm:-right-4 sm:w-52 lg:-right-8 lg:w-60">

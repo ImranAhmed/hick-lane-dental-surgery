@@ -32,12 +32,6 @@ export function TreatmentPage({ slug }: { slug: string }) {
     <>
       {/* Header */}
       <section className="relative overflow-hidden pb-14 pt-28 sm:pt-32 lg:pb-20 lg:pt-36">
-        <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-          <div className="absolute inset-0 bg-gradient-to-b from-teal-mist via-cream to-cream" />
-          <div className="absolute -left-24 top-0 h-[28rem] w-[28rem] rounded-full bg-teal-bright/20 blur-[120px]" />
-          <div className="absolute -right-16 top-32 h-[24rem] w-[24rem] rounded-full bg-coral/15 blur-[120px]" />
-        </div>
-
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <nav aria-label="Breadcrumb" className="animate-rise text-sm text-ink-mute">
             <ol className="flex flex-wrap items-center gap-2">
@@ -89,10 +83,6 @@ export function TreatmentPage({ slug }: { slug: string }) {
 
             <div className="animate-rise lg:col-span-6" style={{ animationDelay: "160ms" }}>
               <div className="relative">
-                <div
-                  className="absolute -inset-4 -z-10 rounded-[2.5rem] bg-gradient-to-br from-teal-soft to-coral-soft opacity-70 blur-2xl"
-                  aria-hidden="true"
-                />
                 <div className="aspect-[4/3] overflow-hidden rounded-[2rem] bg-teal-soft shadow-lift ring-1 ring-ink/5">
                   <Picture
                     name={t.image}
@@ -116,9 +106,9 @@ export function TreatmentPage({ slug }: { slug: string }) {
       <section className="pb-20 sm:pb-28">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12">
           <article className="prose-dental lg:col-span-7">
-            {t.sections.map((s) => (
-              <Reveal key={s.heading}>
-                <h2 className="!mt-0 pt-10 first:pt-0">{s.heading}</h2>
+            {t.sections.map((s, i) => (
+              <Reveal key={s.heading} className={i > 0 ? "mt-14 sm:mt-20" : ""}>
+                <h2 className="!mt-0">{s.heading}</h2>
                 {s.paragraphs?.map((p) => <p key={p}>{p}</p>)}
                 {s.bullets && (
                   <ul>
@@ -130,9 +120,9 @@ export function TreatmentPage({ slug }: { slug: string }) {
               </Reveal>
             ))}
 
-            <Reveal>
-              <h2 className="!mt-0 pt-10">What to expect, step by step</h2>
-              <ol className="mt-6 grid gap-4 sm:grid-cols-3">
+            <Reveal className="mt-14 sm:mt-20">
+              <h2 className="!mt-0">What to expect, step by step</h2>
+              <ol className="mt-8 grid gap-4 sm:grid-cols-3">
                 {t.steps.map((s, i) => (
                   <li
                     key={s.title}
@@ -248,11 +238,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
       {/* CTA band */}
       <section className="px-5 pb-24 sm:px-8 lg:pb-28">
         <Reveal>
-          <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.25rem] bg-gradient-to-br from-ink via-ink to-teal-deep p-8 text-white sm:p-14">
-            <div
-              className="absolute -right-20 -top-20 h-72 w-72 rounded-full bg-coral/30 blur-3xl"
-              aria-hidden="true"
-            />
+          <div className="relative mx-auto max-w-7xl overflow-hidden rounded-[2.25rem] bg-ink p-8 text-white sm:p-14">
             <div className="relative flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
               <div className="max-w-xl">
                 <h2 className="text-balance text-3xl font-medium leading-tight tracking-tight sm:text-5xl">

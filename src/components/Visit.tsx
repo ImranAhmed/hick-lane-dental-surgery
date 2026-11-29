@@ -66,10 +66,6 @@ function MapEmbed() {
             className="absolute inset-0 opacity-60 [background-image:linear-gradient(to_right,rgba(14,138,140,0.14)_1px,transparent_1px),linear-gradient(to_bottom,rgba(14,138,140,0.14)_1px,transparent_1px)] [background-size:36px_36px]"
             aria-hidden="true"
           />
-          <div
-            className="absolute left-1/2 top-1/2 h-72 w-72 -translate-x-1/2 -translate-y-1/2 rounded-full bg-teal-bright/20 blur-3xl"
-            aria-hidden="true"
-          />
           <span className="relative flex h-16 w-16 items-center justify-center rounded-full bg-coral text-ink-deep shadow-lift">
             <Icon name="pin" className="h-8 w-8" />
           </span>

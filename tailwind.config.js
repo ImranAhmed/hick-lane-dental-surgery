@@ -47,7 +47,6 @@ export default {
       boxShadow: {
         soft: "0 1px 2px rgba(10,42,51,0.04), 0 12px 32px -12px rgba(10,42,51,0.14)",
         lift: "0 2px 4px rgba(10,42,51,0.05), 0 24px 56px -16px rgba(10,42,51,0.28)",
-        glow: "0 0 0 1px rgba(255,255,255,0.08), 0 30px 80px -20px rgba(20,163,163,0.45)",
       },
       keyframes: {
         rise: {

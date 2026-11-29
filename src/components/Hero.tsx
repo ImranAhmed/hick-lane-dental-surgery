@@ -14,14 +14,6 @@ const reassurance = [
 export function Hero() {
   return (
     <section className="relative overflow-hidden pb-16 pt-28 sm:pt-32 lg:pb-28 lg:pt-36">
-      {/* Atmosphere */}
-      <div className="pointer-events-none absolute inset-0 -z-10" aria-hidden="true">
-        <div className="absolute inset-0 bg-gradient-to-b from-teal-mist via-cream to-cream" />
-        <div className="absolute -left-32 top-10 h-[34rem] w-[34rem] rounded-full bg-teal-bright/20 blur-[120px]" />
-        <div className="absolute -right-24 top-40 h-[30rem] w-[30rem] rounded-full bg-coral/20 blur-[130px]" />
-        <div className="grain absolute inset-0 opacity-[0.07] mix-blend-multiply" />
-      </div>
-
       <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-10">
         <div className="lg:col-span-6">
           <p className="eyebrow animate-rise">Dentist in Batley, West Yorkshire</p>
@@ -88,10 +80,6 @@ export function Hero() {
           className="relative mx-auto w-full max-w-[34rem] animate-rise lg:col-span-6 lg:max-w-none lg:pl-8"
           style={{ animationDelay: "200ms" }}
         >
-          <div
-            className="absolute -inset-6 -z-10 rounded-[3rem] bg-gradient-to-br from-teal-soft/80 to-transparent blur-2xl"
-            aria-hidden="true"
-          />
           <div className="relative mx-auto aspect-[4/4.6] w-full max-w-[34rem] overflow-hidden rounded-t-[999px] rounded-b-[2.25rem] bg-teal-soft shadow-lift ring-1 ring-ink/5 lg:mr-0">
             <Picture
               name="checkup"
@@ -100,10 +88,6 @@ export function Hero() {
               priority
               className="h-full w-full object-cover"
               style={{ objectPosition: "64% 50%" }}
-            />
-            <div
-              className="absolute inset-0 bg-gradient-to-t from-ink-deep/35 via-transparent to-transparent"
-              aria-hidden="true"
             />
           </div>
 
