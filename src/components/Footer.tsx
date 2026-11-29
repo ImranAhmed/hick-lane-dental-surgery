@@ -29,8 +29,8 @@ export function Footer() {
               <Logo tone="light" />
             </a>
             <p className="mt-6 max-w-sm text-[15px] leading-relaxed text-white/60">
-              A friendly local dental practice in Batley. Clear advice, honest costs and
-              care at your pace.
+              A family-run private and NHS dental practice in Batley since 2008. Clear
+              advice, honest costs and care at your pace.
             </p>
             <address className="mt-6 text-[15px] not-italic leading-relaxed">
               <span className="block text-white">{ADDRESS.street}</span>

@@ -32,6 +32,51 @@ export const IMAGE_MANIFEST = {
     ],
     "width": 1600,
     "height": 900
+  },
+  "xray": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 720
+  },
+  "brush": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 869
+  },
+  "bite": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 565
+  },
+  "model": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 639
+  },
+  "exam": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 639
   }
 } as const;
 

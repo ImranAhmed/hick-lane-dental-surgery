@@ -55,6 +55,18 @@ export function Practice() {
                 aria-hidden="true"
               />
             </div>
+            {/* Panoramic X-ray inset */}
+            <div className="absolute -right-2 -top-6 w-40 rotate-3 overflow-hidden rounded-2xl border border-white/25 bg-black shadow-lift ring-1 ring-black/40 sm:-right-4 sm:w-52 lg:-right-8 lg:w-60">
+              <Picture
+                name="xray"
+                alt="Panoramic dental X-ray showing a full set of upper and lower teeth"
+                sizes="(min-width: 1024px) 240px, (min-width: 640px) 208px, 160px"
+                className="aspect-[4/3] w-full object-cover"
+              />
+              <span className="absolute bottom-2 left-2 rounded-full bg-ink-deep/80 px-2.5 py-1 text-[10px] font-bold uppercase tracking-[0.14em] text-white/85 backdrop-blur">
+                Panoramic X-ray
+              </span>
+            </div>
             <div className="absolute -bottom-5 left-5 flex items-center gap-3 rounded-2xl border border-white/20 bg-ink/70 px-4 py-3 shadow-lift backdrop-blur-xl sm:left-8">
               <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-coral text-ink-deep">
                 <Icon name="scan" className="h-5 w-5" />

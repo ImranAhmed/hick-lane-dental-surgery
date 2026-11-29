@@ -6,6 +6,8 @@ import {
   BUSINESS_LEGAL_NAME,
   BUSINESS_NAME,
   CQC_URL,
+  DENTISTS,
+  ESTABLISHED_YEAR,
   GEO,
   HOURS,
   NHS_LISTING_URL,
@@ -27,8 +29,14 @@ const practice = {
   name: BUSINESS_NAME,
   legalName: BUSINESS_LEGAL_NAME,
   url: abs("/"),
-  description:
-    "Friendly general dental practice in Batley, West Yorkshire offering check-ups, hygiene, fillings, teeth whitening, crowns and bridges, root canal treatment, dentures and emergency dental care.",
+  description: `Family-run private and NHS dental practice in Batley, West Yorkshire, established in ${ESTABLISHED_YEAR}. General, restorative, preventative and cosmetic dentistry including check-ups, hygiene, fillings, teeth whitening, crowns and bridges, root canal treatment, dentures and emergency dental care.`,
+  foundingDate: String(ESTABLISHED_YEAR),
+  employee: DENTISTS.map((name) => ({
+    "@type": "Person",
+    name,
+    honorificPrefix: "Dr",
+    worksFor: { "@id": ORG_ID },
+  })),
   telephone: PHONE_E164,
   image: [abs("/og-image.jpg"), abs("/img/checkup-1280.jpg")],
   logo: {

@@ -6,6 +6,7 @@ import { CQC_URL, PHONE_DISPLAY, PHONE_HREF } from "../siteConfig";
 
 const reassurance = [
   "Registered with the Care Quality Commission",
+  "Private and NHS dentistry for the whole family",
   "Options and costs explained before treatment",
   "Nervous patients very welcome",
 ];
@@ -37,9 +38,9 @@ export function Hero() {
             className="mt-6 max-w-xl animate-rise text-lg leading-relaxed text-ink-soft sm:text-xl"
             style={{ animationDelay: "160ms" }}
           >
-            Hick Lane Dental Surgery is a friendly practice on Hick Lane. From routine
-            check-ups to emergency care, we explain everything clearly so you can feel at
-            ease from the moment you walk in.
+            Hick Lane Dental Surgery is a trusted private and NHS dental practice on Hick
+            Lane. From routine check-ups to emergency care, we explain everything clearly so
+            you can feel at ease from the moment you walk in.
           </p>
 
           <div

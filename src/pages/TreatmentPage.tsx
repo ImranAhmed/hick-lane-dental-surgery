@@ -4,9 +4,21 @@ import { Icon } from "../components/Icon";
 import { OpenStatusPill } from "../components/OpenStatus";
 import { Picture } from "../components/Picture";
 import { Reveal } from "../components/Reveal";
+import type { ImageKey } from "../data/imageManifest";
 import { TREATMENTS, getTreatment } from "../data/treatments";
 import { treatmentPath } from "../routes";
 import { NHS_111_URL, PHONE_DISPLAY, PHONE_HREF } from "../siteConfig";
+
+const IMAGE_ALT: Record<ImageKey, string> = {
+  checkup: "A dentist examining a patient's teeth with a mirror and probe",
+  imaging: "A gloved hand pointing at 3D dental scans on a tablet",
+  whitening: "A patient wearing protective glasses during a teeth whitening treatment",
+  xray: "A panoramic dental X-ray of the upper and lower teeth",
+  brush: "An orange toothbrush loaded with green toothpaste on a yellow background",
+  bite: "A close-up of healthy teeth in a natural bite",
+  exam: "A dentist examining a young patient's teeth with a dental probe",
+  model: "A dental teaching model of the upper and lower jaw with teeth and gums",
+};
 
 export function TreatmentPage({ slug }: { slug: string }) {
   const t = getTreatment(slug);
@@ -84,7 +96,7 @@ export function TreatmentPage({ slug }: { slug: string }) {
                 <div className="aspect-[4/3] overflow-hidden rounded-[2rem] bg-teal-soft shadow-lift ring-1 ring-ink/5">
                   <Picture
                     name={t.image}
-                    alt={`Illustrative dental photograph for ${t.name.toLowerCase()}`}
+                    alt={`${IMAGE_ALT[t.image]}, illustrating ${t.name.toLowerCase()}`}
                     sizes="(min-width: 1024px) 640px, 92vw"
                     priority
                     className="h-full w-full object-cover"

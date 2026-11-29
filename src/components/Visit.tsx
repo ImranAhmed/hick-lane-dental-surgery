@@ -113,7 +113,7 @@ export function Visit() {
           </h2>
           <p className="mt-6 text-lg leading-relaxed text-ink-soft">
             We are at {ADDRESS.street}, {ADDRESS.locality}, and welcome patients from{" "}
-            {AREAS_SERVED.slice(0, -1).join(", ")} and {AREAS_SERVED[AREAS_SERVED.length - 1]}.
+            {AREAS_SERVED.slice(1, -1).join(", ")} and {AREAS_SERVED[AREAS_SERVED.length - 1]}.
           </p>
         </Reveal>
 

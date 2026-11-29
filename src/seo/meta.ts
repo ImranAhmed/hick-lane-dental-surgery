@@ -1,5 +1,5 @@
 import { getTreatment } from "../data/treatments";
-import { BUSINESS_NAME, PHONE_DISPLAY, ADDRESS } from "../siteConfig";
+import { BUSINESS_NAME, ESTABLISHED_YEAR, PHONE_DISPLAY, ADDRESS } from "../siteConfig";
 import type { Route } from "../routes";
 
 export type PageMeta = {
@@ -12,7 +12,7 @@ export type PageMeta = {
 
 export const HOME_META: PageMeta = {
   title: `Dentist in Batley | ${BUSINESS_NAME} · ${ADDRESS.postcode}`,
-  description: `${BUSINESS_NAME} is a friendly dental practice at 17 Hick Lane, Batley. Check-ups, hygiene, fillings, whitening, emergency care and more. Call ${PHONE_DISPLAY}.`,
+  description: `Family-run private and NHS dentist at 17 Hick Lane, Batley, serving local families since ${ESTABLISHED_YEAR}. Check-ups, hygiene, whitening, emergency care. Call ${PHONE_DISPLAY}.`,
   image: "/og-image.jpg",
 };
 

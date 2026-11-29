@@ -2,7 +2,8 @@
  * Single source of truth for everything about the practice.
  * UI, meta tags, JSON-LD, sitemap and the footer are all generated from here.
  *
- * Details were taken from the practice's public CQC and NHS listings.
+ * Details were taken from the practice's public CQC and NHS listings and from
+ * the practice's own website copy.
  * Anything marked TODO needs confirming with the practice before launch.
  */
 
@@ -47,15 +48,25 @@ export const NHS_LISTING_URL =
   "https://www.nhs.uk/services/dentist/hick-lane-dental-surgery/V002566";
 export const NHS_111_URL = "https://111.nhs.uk/";
 
-/** Towns patients travel from, used in copy and schema. */
+/** From the practice's own copy. */
+export const ESTABLISHED_YEAR = 2008;
+export const LED_SINCE_YEAR = 2015;
+export const DENTISTS = ["Dr Omar Munir", "Dr Nazia Ahmed"] as const;
+
+/**
+ * Towns patients travel from, used in copy and schema. The first five come from
+ * the practice's own copy; the rest are neighbouring towns.
+ */
 export const AREAS_SERVED = [
   "Batley",
-  "Birstall",
   "Dewsbury",
+  "Wakefield",
+  "Morley",
+  "Leeds",
+  "Birstall",
   "Heckmondwike",
   "Cleckheaton",
   "Mirfield",
-  "Morley",
   "Gomersal",
 ] as const;
 
