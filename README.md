@@ -39,7 +39,7 @@ Schema: `Dentist`/`LocalBusiness` (address, geo, hours, areas, CQC/NHS `sameAs`)
 | Treatment pages (copy, FAQs, steps) | `src/data/treatments.ts` |
 | Home FAQs | `src/data/faq.ts` |
 | Page titles and descriptions | `src/seo/meta.ts` |
-| Photos | drop originals in `images/`, update `scripts/optimize-images.mjs`, run `npm run images` |
+| Photos | optimised copies live in `public/img`. To change them, put the originals in `images/` (not committed), update `scripts/optimize-images.mjs`, run `npm run images` |
 
 ## Before launch
 

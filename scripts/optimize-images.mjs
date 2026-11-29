@@ -30,6 +30,17 @@ const photos = [
   },
 ];
 
+// The originals are not kept in the repo (the optimised copies in public/img are
+// what ships). Bail out before touching public/img if they are missing.
+const missing = photos.filter((p) => !fs.existsSync(path.join(SRC, p.file)));
+if (missing.length) {
+  console.error(
+    `Source photos not found in ./${SRC}:\n${missing.map((p) => `  - ${p.file}`).join("\n")}\n` +
+      `Add the originals (e.g. from Unsplash) to ./${SRC} and run again. public/img was left untouched.`,
+  );
+  process.exit(1);
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 

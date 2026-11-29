@@ -7,3 +7,6 @@ dist-ssr
 .env.*
 !.env.example
 *.tsbuildinfo
+
+# Full-size source photos (optimised copies live in public/img)
+images/
