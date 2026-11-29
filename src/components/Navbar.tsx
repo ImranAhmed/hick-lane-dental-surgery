@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useState, type MouseEvent } from "react";
 import { AnimatePresence, LazyMotion, m } from "framer-motion";
 import { Icon } from "./Icon";
 import { Logo } from "./Logo";
@@ -26,6 +26,30 @@ export function Navbar() {
       window.removeEventListener("keydown", onKey);
     };
   }, [open]);
+
+  /**
+   * The page is scroll-locked while the menu is open, so a plain anchor click
+   * changes the hash but never scrolls. Unlock first, then scroll ourselves.
+   * Links to other pages fall through to normal navigation.
+   */
+  function onMenuLinkClick(e: MouseEvent<HTMLAnchorElement>, href: string) {
+    setOpen(false);
+    const [path, hash] = href.split("#");
+    if (!hash || (path || "/") !== window.location.pathname) return;
+    const target = document.getElementById(hash);
+    if (!target) return;
+    e.preventDefault();
+    document.body.style.overflow = "";
+    history.pushState(null, "", href);
+    // Give React a moment to close the menu and release the scroll lock first.
+    window.setTimeout(() => {
+      const offset = parseFloat(getComputedStyle(target).scrollMarginTop) || 0;
+      window.scrollTo({
+        top: target.getBoundingClientRect().top + window.scrollY - offset,
+        behavior: "smooth",
+      });
+    }, 60);
+  }
 
   return (
     <header
@@ -95,7 +119,7 @@ export function Navbar() {
                   <li key={link.href}>
                     <a
                       href={link.href}
-                      onClick={() => setOpen(false)}
+                      onClick={(e) => onMenuLinkClick(e, link.href)}
                       className="flex items-center justify-between py-4 font-display text-3xl font-bold tracking-tight text-ink"
                     >
                       {link.label}
@@ -105,7 +129,7 @@ export function Navbar() {
                 ))}
               </ul>
               <div className="mt-6 grid gap-3 sm:grid-cols-2">
-                <a href="/#book" onClick={() => setOpen(false)} className="btn-orange">
+                <a href="/#book" onClick={(e) => onMenuLinkClick(e, "/#book")} className="btn-orange">
                   Book appointment
                 </a>
                 <a href={PHONE_HREF} className="btn-ghost">
