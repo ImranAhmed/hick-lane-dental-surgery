@@ -30,8 +30,8 @@ export const TREATMENTS: readonly Treatment[] = [
     name: "Check-ups & examinations",
     blurb: "A thorough look at your teeth, gums and mouth, so small problems stay small.",
     icon: "search",
-    image: "checkup",
-    imagePosition: "50% 40%",
+    image: "tools",
+    imagePosition: "50% 55%",
     seoTitle: "Dental Check-ups in Batley | Hick Lane Dental Surgery",
     seoDescription:
       "Routine dental check-ups and examinations at Hick Lane Dental Surgery, Batley WF17. Catch problems early and keep your smile healthy. Call 01924 474929.",
@@ -148,8 +148,8 @@ export const TREATMENTS: readonly Treatment[] = [
     name: "Fillings & tooth repair",
     blurb: "Natural-looking repairs for decayed, worn or chipped teeth.",
     icon: "shield",
-    image: "xray",
-    imagePosition: "50% 55%",
+    image: "bonding",
+    imagePosition: "50% 50%",
     seoTitle: "Dental Fillings in Batley | Hick Lane Dental Surgery",
     seoDescription:
       "Tooth-coloured fillings and tooth repair in Batley. Gentle, clearly explained treatment at Hick Lane Dental Surgery, WF17. Call 01924 474929.",
@@ -281,8 +281,8 @@ export const TREATMENTS: readonly Treatment[] = [
     name: "Teeth whitening",
     blurb: "Dentist-supervised whitening for a brighter smile, done safely.",
     icon: "sun",
-    image: "whitening",
-    imagePosition: "70% 50%",
+    image: "aligner",
+    imagePosition: "50% 45%",
     seoTitle: "Teeth Whitening in Batley | Hick Lane Dental Surgery",
     seoDescription:
       "Safe, dentist-supervised teeth whitening in Batley. Book a consultation at Hick Lane Dental Surgery, WF17 5TD. Call 01924 474929.",

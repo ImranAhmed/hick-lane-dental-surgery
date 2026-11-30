@@ -18,6 +18,9 @@ const IMAGE_ALT: Record<ImageKey, string> = {
   bite: "A close-up of healthy teeth in a natural bite",
   exam: "A dentist examining a young patient's teeth with a dental probe",
   model: "A dental teaching model of the upper and lower jaw with teeth and gums",
+  tools: "Dental instruments, including probes and a mirror, laid out on a white tray",
+  aligner: "A person fitting a clear plastic tray over their teeth",
+  bonding: "A dentist using a small green applicator on a tooth while a cheek retractor holds the lips back",
 };
 
 export function TreatmentPage({ slug }: { slug: string }) {

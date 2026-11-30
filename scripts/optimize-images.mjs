@@ -54,6 +54,21 @@ const photos = [
     file: "atikah-akhtar-hKaYlAF1nDw-unsplash.jpg",
     widths: [480, 640, 960],
   },
+  {
+    key: "tools",
+    file: "tools.jpg",
+    widths: [480, 640, 960],
+  },
+  {
+    key: "aligner",
+    file: "aligner.jpg",
+    widths: [480, 640, 960],
+  },
+  {
+    key: "bonding",
+    file: "bonding.jpg",
+    widths: [480, 640, 960],
+  },
 ];
 
 // The originals are not kept in the repo (the optimised copies in public/img are

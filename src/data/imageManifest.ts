@@ -77,6 +77,33 @@ export const IMAGE_MANIFEST = {
     ],
     "width": 960,
     "height": 639
+  },
+  "tools": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 719
+  },
+  "aligner": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 639
+  },
+  "bonding": {
+    "widths": [
+      480,
+      640,
+      960
+    ],
+    "width": 960,
+    "height": 639
   }
 } as const;
 
